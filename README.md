@@ -1,8 +1,8 @@
 # Ex.No.7 – Develop a Prompt-Based Application Tailored to Personal Needs
 
-### Date: 7-12-2026
-### Name: S Navaneeth
-### Register No.: 212225240097
+### Date: 10-12-2026
+### Name: VIGNESH K
+### Register No.: 212225240183
 
 ---
 
